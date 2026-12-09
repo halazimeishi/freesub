@@ -6,17 +6,18 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: 172.64.155.42
+  port: 443
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: senflarelink-node-l0zzug.pages.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: free.nadun.store
+      Host: senflarelink-node-l0zzug.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
